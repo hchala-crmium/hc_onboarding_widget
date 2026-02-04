@@ -25,8 +25,8 @@
 ### 1. Клонування репозиторію
 
 ```bash
-git clone https://github.com/hchala-crmium/hc-onboarding-widget.git
-cd hc-onboarding-widget
+git clone https://github.com/hchala-crmium/hc_onboarding_widget.git
+cd hc_onboarding_widget
 ```
 
 ### 2. Встановлення Zoho Extension Toolkit (ZET)
