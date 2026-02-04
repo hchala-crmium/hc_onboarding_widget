@@ -1,0 +1,36 @@
+{
+  "service": "CRM",
+  "locale": ["uk"],
+  "version": "1.0.0",
+  "type": "widget",
+  "name": "HC Onboarding Widget",
+  "description": "Widget with deals, tasks, and activities",
+  "category": "productivity",
+  "modules": ["Contacts", "Leads", "Accounts"],
+  "widgets": {
+    "contact_detail_widget": {
+      "location": "DetailPage",
+      "name": "HC Onboarding",
+      "file": "app/widget.html",
+      "scopes": [
+        "ZohoCRM.modules.ALL",
+        "ZohoCRM.modules.contacts.ALL",
+        "ZohoCRM.modules.leads.ALL",
+        "ZohoCRM.modules.deals.READ",
+        "ZohoCRM.modules.tasks.ALL",
+        "ZohoCRM.modules.events.READ",
+        "ZohoCRM.settings.ALL",
+        "ZohoCRM.users.READ"
+      ],
+      "button_label": "HC Onboarding",
+      "window": {
+        "height": "800",
+        "width": "800"
+      }
+    }
+  },
+  "whitelisted_domains": [
+    "https://*.zoho.com",
+    "https://*.zohoapis.com"
+  ]
+}

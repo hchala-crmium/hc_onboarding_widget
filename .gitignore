@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Server files with sensitive data
+server/
+cert.pem
+key.pem
+
+# Logs
+*.log
+ZET-debug.log
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build files
+dist/
+build/

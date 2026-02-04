@@ -1,0 +1,90 @@
+/* Загальні стилі */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9fafc;
+  margin: 0;
+  padding: 20px;
+}
+
+#widget-container {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+/* Заголовки */
+header h2, section h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Повідомлення */
+.error-message {
+  display: none;
+  color: #d9534f;
+  margin-top: 10px;
+}
+
+.info-message {
+  display: none;
+  color: #6c757d;
+  margin-top: 10px;
+}
+
+/* Таблиця */
+#deals-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#deals-table th, 
+#deals-table td {
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+#deals-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+#deals-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+#deals-table tr:hover {
+  background-color: #e6f7ff;
+}
+
+/* Кнопки */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Поле пошуку */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+#search-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

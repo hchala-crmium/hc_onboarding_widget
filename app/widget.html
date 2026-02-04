@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>CRM Widget</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="widget-container">
+      <header>
+        <h2 id="record-title">Loading...</h2>
+      </header>
+
+      <section id="loading">Loading data...</section>
+
+      <section id="content" style="display: none">
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Phone:</strong> <span id="phone"></span></p>
+        <p><strong>Company:</strong> <span id="company"></span></p>
+      </section>
+
+      <section id="search">
+        <h2>Search other contacts</h2>
+        <div class="search-bar">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Enter search term..."
+          />
+          <button id="search-btn">🔍 Search</button>
+        </div>
+        <ul id="search-results"></ul>
+        <p id="no-search-results" class="info-message">No search results</p>
+      </section>
+
+      <section id="deals">
+  <h2>Deals</h2>
+
+  <div class="filters">
+    <label for="stage-filter">Stage:</label>
+    <select id="stage-filter">
+      <option value="">All</option>
+      <option value="Sending an Offer">Sending an Offer</option>
+      <option value="Negotiation">Negotiation</option>
+      <option value="Getting Payment">Getting Payment</option>
+      <option value="Student">Student</option>
+      <option value="Closed Won">Closed Won</option>
+      <option value="Closed Lost">Closed Lost</option>
+      <option value="Hold">Hold</option>
+    </select>
+
+    <label for="date-from">From:</label>
+    <input type="date" id="date-from" />
+
+    <label for="date-to">To:</label>
+    <input type="date" id="date-to" />
+
+    <button id="apply-filters">Apply Filters</button>
+  </div>
+
+  <table id="deals-table">
+    <thead>
+      <tr>
+        <th>Deal Name</th>
+        <th>Amount</th>
+        <th>Stage</th>
+        <th>Closing Date</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4"></td>
+      </tr>
+    </tfoot>
+  </table>
+  <div id="no-deals" class="error-message">No Deals with this contact</div>
+</section>
+
+      <section id="activities">
+        <h2>Activities</h2>
+        <ul id="activities-list"></ul>
+        <div id="no-activities" class="error-message">No recent activities</div>
+      </section>
+
+      <section id="actions">
+        <button id="refresh-btn">🔄 Refresh Data</button>
+        <button id="create-task-btn">➕ Create Task</button>
+        <button id="send-email-btn">✉️ Send Email</button>
+      </section>
+
+      <section id="error" class="error-message">Error loading data</section>
+    </div>
+
+    <script src="https://live.zwidgets.com/js-sdk/1.0.5/ZohoEmbededAppSDK.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
